@@ -1,4 +1,4 @@
-# Sentiment Analysis (VADER + Keras) — Project README
+# Sentiment Analysis using VADER
 
 Overview
 - This workspace contains a Jupyter/Colab notebook that implements a sentiment-analysis pipeline using VADER-derived token scores as input features to a Keras neural network. The notebook trains an "enhanced" model, saves it, and contains a test script to produce a competition-style prediction CSV.
